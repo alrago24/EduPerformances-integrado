@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"name": "Backend (Spring Boot)",
+			"path": "EduPerformanceBack"
+		},
+		{
+			"name": "Frontend (React + Vite)",
+			"path": "EduPerformanceFront"
+		},
+		{
+			"name": "Análisis de Datos (Python)",
+			"path": "Proyecto_analisis_Python"
+		}
+	],
+	"settings": {
+		"java.configuration.updateBuildConfiguration": "automatic"
+	}
+}
